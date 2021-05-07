@@ -1,0 +1,8 @@
+Welcome to the Voyage wiki!
+the content is my journey in GitHub
+
+https://guides.github.com/activities/hello-world/
+1. creating repository
+2. commit a change
+3. pull request
+4. merge!
